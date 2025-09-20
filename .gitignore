@@ -1,0 +1,7 @@
+*.rbxl
+*.rbxl.lock
+Packages
+ServerPackages
+sourcemap.json
+build.toml
+.luaurc

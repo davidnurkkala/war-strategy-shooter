@@ -1,0 +1,1 @@
+This will be synced as a StringValue to ServerStorage.Assets.
